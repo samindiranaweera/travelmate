@@ -12,34 +12,34 @@ TravelMate was developed as an individual coursework project under the Travel an
 
 # Features
 
-1.User registration and login using Firebase Authentication
-2.Add new travel destinations
-3.View a list of saved destinations
-4.View detailed destination information
-5.Update destination details
-6.Delete destinations
-7.SnackBar notifications
-8.Manual refresh option to synchronize data
-9.Offline data access with automatic cloud synchronization
+- User registration and login using Firebase Authentication
+- Add new travel destinations
+- View a list of saved destinations
+- View detailed destination information
+- Update destination details
+- Delete destinations
+- SnackBar notifications
+- Manual refresh option to synchronize data
+- Offline data access with automatic cloud synchronization
 
 # Screens Included
 
-1.Login Screen
-2.Register Screen
-3.Destination List Screen
-4.Add Destination Screen
-5.Destination Detail Screen
-6.Edit Destination Screen
-7.About Screen
-8.Account Screen
+- Login Screen
+- Register Screen
+- Destination List Screen
+- Add Destination Screen
+- Destination Detail Screen
+- Edit Destination Screen
+- About Screen
+- Account Screen
 
 # Technology Stack
 
-Flutter
-Dart
-Firebase Authentication
-Firebase Cloud Firestore
-Provider state management
+- Flutter
+- Dart
+- Firebase Authentication
+- Firebase Cloud Firestore
+- Provider state management
 
 # Database Structure
 
@@ -78,24 +78,24 @@ Firestore offline persistence allows users to view previously loaded destination
 
 # Testing
 
-Login and registration tested successfully
-CRUD operations tested using Firebase Firestore
-User feedback messages verified
-Release APK tested on Android emulator
+- Login and registration tested successfully
+- CRUD operations tested using Firebase Firestore
+- User feedback messages verified
+- Release APK tested on Android emulator
 
 # Deliverables
 
-Source code uploaded to GitHub
-Release APK generated
-Demonstration video prepared
-Technical documentation completed
+- Source code uploaded to GitHub
+- Release APK generated
+- Demonstration video prepared
+- Technical documentation completed
 
 # Future Enhancements
 
-Google Maps integration
-Image uploads for destinations
-Travel reminders and notifications
-Destination sharing functionality
+- Google Maps integration
+- Image uploads for destinations
+- Travel reminders and notifications
+- Destination sharing functionality
 
 # Author
 R.A. Samindi Imeshka Anjalee Ranaweera (E113956)
